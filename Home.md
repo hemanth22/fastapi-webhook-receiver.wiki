@@ -1,7 +1,7 @@
 Welcome to the fastapi-webhook-receiver wiki!
 
 Test in UAT, yet to plan for prod
-```
+```python
 from fastapi import FastAPI, HTTPException
 from fastapi import Request
 from fastapi.responses import JSONResponse
