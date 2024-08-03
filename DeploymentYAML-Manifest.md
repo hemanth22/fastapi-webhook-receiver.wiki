@@ -5,16 +5,16 @@ metadata:
   name: fastapi-webhook-receiver-bitroid
   namespace: bitroid-dev
   uid: 6557e5bd-647d-4838-9539-2f3e1e19205b
-  resourceVersion: '2580427801'
-  generation: 1
+  resourceVersion: '2580433523'
+  generation: 2
   creationTimestamp: '2024-08-03T03:04:58Z'
   annotations:
-    deployment.kubernetes.io/revision: '1'
+    deployment.kubernetes.io/revision: '2'
   managedFields:
     - manager: Mozilla
       operation: Update
       apiVersion: apps/v1
-      time: '2024-08-03T03:04:58Z'
+      time: '2024-08-03T03:07:26Z'
       fieldsType: FieldsV1
       fieldsV1:
         'f:spec':
@@ -42,7 +42,7 @@ metadata:
                   'f:name': {}
                   'f:ports':
                     .: {}
-                    'k:{"containerPort":8080,"protocol":"TCP"}':
+                    'k:{"containerPort":8000,"protocol":"TCP"}':
                       .: {}
                       'f:containerPort': {}
                       'f:protocol': {}
@@ -57,7 +57,7 @@ metadata:
     - manager: kube-controller-manager
       operation: Update
       apiVersion: apps/v1
-      time: '2024-08-03T03:05:11Z'
+      time: '2024-08-03T03:07:28Z'
       fieldsType: FieldsV1
       fieldsV1:
         'f:metadata':
@@ -104,7 +104,7 @@ spec:
         - name: container
           image: 'quay.io/hemanth22/fastapi-webhook-receiver:releasev1'
           ports:
-            - containerPort: 8080
+            - containerPort: 8000
               protocol: TCP
           resources: {}
           terminationMessagePath: /dev/termination-log
@@ -123,7 +123,7 @@ spec:
   revisionHistoryLimit: 10
   progressDeadlineSeconds: 600
 status:
-  observedGeneration: 1
+  observedGeneration: 2
   replicas: 1
   updatedReplicas: 1
   readyReplicas: 1
@@ -137,8 +137,8 @@ status:
       message: Deployment has minimum availability.
     - type: Progressing
       status: 'True'
-      lastUpdateTime: '2024-08-03T03:05:11Z'
+      lastUpdateTime: '2024-08-03T03:07:28Z'
       lastTransitionTime: '2024-08-03T03:04:58Z'
       reason: NewReplicaSetAvailable
-      message: ReplicaSet "fastapi-webhook-receiver-bitroid-f8599598" has successfully progressed.
+      message: ReplicaSet "fastapi-webhook-receiver-bitroid-757899bd6b" has successfully progressed.
 ```
