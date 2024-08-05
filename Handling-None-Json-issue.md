@@ -50,6 +50,7 @@ output_file = 'new_data.json'
 
 # Process the JSON data
 process_json(input_file, output_file)
+
 ```
 
 __data.json__
