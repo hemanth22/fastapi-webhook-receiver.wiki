@@ -56,3 +56,8 @@ __data.json__
 ```json
 {'source': 'GitGuardian', 'timestamp': '2024-08-05T16: 46: 20.255960Z', 'action': 'incident_reopened', 'message': 'This incident has been reopened.', 'target_user': 'Hemanth B <hemanth22hemu@gmail.com>', 'incident': {'id': 5505127, 'date': '2023-01-16T14: 40: 06.079644Z', 'detector': None, 'secret_hash': None, 'hmsl_hash': None, 'secret_revoked': None, 'validity': None, 'occurrence_count': 3, 'status': 'triggered', 'regression': False, 'assignee_email': None, 'severity': 'info', 'ignored_at': None, 'ignore_reason': None, 'resolved_at': None, 'gitguardian_url': 'https: //dashboard.gitguardian.com/workspace/6741/incidents/5505127', 'share_url': None}}
 ```
+
+
+```python
+json_reformater.py
+```
